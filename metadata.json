@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Striker '26 — Arcade Football",
+  "description": "Fast-paced 5v5 arcade football game featuring charged power shots, precision passing, through-balls, sprint stamina management, slide tackles, and tactical team AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
